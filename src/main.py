@@ -1,4 +1,4 @@
-import feedparser # to parse the feeds (what did you expect this to do)
+import feedparser # to parse the feeds
 import os # to get the user's home directory
 import platform # to get the os to get the correct variable
 import csv # to check for new posts
@@ -114,11 +114,11 @@ Summary:
         feed_titles.append(feed.feed.title)
 # get the directory for each os
 if os_type == "Windows":
-    subbed_feed_file = os.environ.get("UserProfile") + "\\subbedFeeds.txt"
-    subbed_feed_monitor = os.environ.get("UserProfile") + "\\subbedFeedsContent.csv"
+    subbed_feed_file = os.environ.get("UserProfile") + "/.rssreader/subbedFeeds.txt"
+    subbed_feed_monitor = os.environ.get("UserProfile") + "/subbedFeedsContent.csv"
 elif os_type == "Darwin" or os_type == "Linux":
-    subbed_feed_file = os.environ.get("HOME") + "/subbedFeeds.txt"
-    subbed_feed_monitor = os.environ.get("HOME") + "/subbedFeedsContent.csv"
+    subbed_feed_file = os.environ.get("HOME") + "/.rssreader/subbedFeeds.txt"
+    subbed_feed_monitor = os.environ.get("HOME") + "/.rssreader/subbedFeedsContent.csv"
 
 is_new_file = False
 # check if the feed file exists
