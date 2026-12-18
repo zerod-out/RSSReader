@@ -1,26 +1,28 @@
 # RSSReader
-RSSReader is a RSS Reader made in Python. It takes feeds from URLs, checks for new posts, and outputs it into markdown-friendly formatting. It saves feed urls and feed posts in 2 files in the user's home directory. 
+
+RSSReader is a RSS Reader made in Python. It takes feeds from URLs, checks for new posts, and outputs it into markdown-friendly formatting. It saves feed urls and feed posts in 2 files in the user's home directory.
 
 This works on Windows, Mac OS, and GNU/Linux systems.
 
 ## Directions to use
+
 First, clone this repository using git clone.
 
 ```bash
-git clone https://github.com/HydeZero/RSSReader.git
+git clone https://github.com/zerod-out/RSSReader.git
 ```
 
 Now, `cd` into the directory created by the repository and make a virtual environment there.
 
 ```bash
-python3 -m venv ./.env
+python3 -m venv ./.venv
 ```
 
 Activate the virtual environment.
 
-Windows: ``./env/Scripts/activate.bat`` for CMD or ``./env/Scripts/activate.ps1`` for Powershell
+Windows: ``./.venv/Scripts/activate.bat`` for CMD or ``./.venv/Scripts/activate.ps1`` for Powershell
 
-Mac OS and Linux: ``source ./.env/bin/activate``
+Mac OS and Linux: ``source ./.venv/bin/activate``
 
 Finally, install the required dependencies using `pip install`.
 
@@ -28,7 +30,7 @@ Finally, install the required dependencies using `pip install`.
 pip install -r requirements.txt
 ```
 
-Now, you are ready to use it! Just run `python3 ./src/main.py` and add a feed. It will automatically create 2 files in your home directory to store feed posts and feed urls. They are subbedFeeds.txt and subbedFeedsContent.csv, so dont delete those.
+Now, you are ready to use it! Just run `python3 ./src/main.py` and add a feed. It will automatically create 2 files in your home directory under `~/.rssreader` to store feed posts and feed urls. They are subbedFeeds.txt and subbedFeedsContent.csv, so dont delete those.
 
 Every time it runs, it will check for new posts.
 
